@@ -1,0 +1,30 @@
+{
+  "verified_at_utc": "2026-11-28T16:31:54.369634+00:00",
+  "participant": "Naufal Ahmad-C24",
+  "source_csv_unchanged": true,
+  "python_source_compiles": true,
+  "relative_document_links_valid": true,
+  "api_key_literal_or_google_pattern_in_delivery": false,
+  "asgi_endpoint_scenarios": {
+    "passed": 10,
+    "total": 10,
+    "mode": "real_Gemini_for_3_FAQ_cases"
+  },
+  "offline_regression_tests": {
+    "passed": 13,
+    "total": 13
+  },
+  "external_process_local_http": {
+    "passed": 9,
+    "total": 9,
+    "mode": "replay_no_API_key"
+  },
+  "docker_build_run": "PASSED_REAL_LINUX_CONTAINER_LIVE",
+  "submission_fully_verified": true,
+  "docker_external_http": {
+    "passed": 9,
+    "total": 9,
+    "mode": "live_real_gemini"
+  },
+  "docker_fresh_gemini_responses": 3
+}

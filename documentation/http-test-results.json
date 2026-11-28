@@ -1,0 +1,163 @@
+{
+  "created_at_utc": "2026-11-28T03:36:51.867557+00:00",
+  "environment": "local-uvicorn-replay-no-api-key",
+  "base_url": "http://127.0.0.1:60240",
+  "transport": "real HTTP request from outside service process",
+  "total": 9,
+  "passed": 9,
+  "cases": [
+    {
+      "query": "Berapa jatah cuti tahunan karyawan tetap?",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Karyawan tetap mendapat jatah 12 hari cuti tahunan yang dapat diambil setelah masa kerja minimal 3 bulan. [FAQ 1]"
+      },
+      "expected": {
+        "http_status": 200,
+        "intent": "faq",
+        "status": "success",
+        "contains": "12"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.009
+    },
+    {
+      "query": "Bagaimana cara reset password VPN perusahaan?",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Reset password VPN dapat dilakukan secara mandiri melalui portal self-service IT, atau Anda dapat menghubungi tim IT Support jika akun Anda terkunci. [FAQ 8]"
+      },
+      "expected": {
+        "http_status": 200,
+        "intent": "faq",
+        "status": "success",
+        "contains": "FAQ 8"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.008
+    },
+    {
+      "query": "Cek status TICKET-0002",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "ticket_status",
+        "data": "TICKET-0002: Permintaan akses Google Analytics. Status: Diproses. Pembaruan terakhir: 2026-08-25."
+      },
+      "expected": {
+        "http_status": 200,
+        "intent": "ticket_status",
+        "status": "success",
+        "contains": "Diproses"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.007
+    },
+    {
+      "query": "Cek status TICKET-9999",
+      "http_status": 200,
+      "response": {
+        "status": "not_found",
+        "intent": "ticket_status",
+        "data": "Tiket TICKET-9999 tidak ditemukan pada data mock. Periksa ID tiket Anda."
+      },
+      "expected": {
+        "http_status": 200,
+        "intent": "ticket_status",
+        "status": "not_found",
+        "contains": "tidak ditemukan"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.004
+    },
+    {
+      "query": "Bagaimana cuaca besok?",
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "unknown",
+        "data": "Saya membantu informasi kebijakan internal/IT atau pengecekan status tiket. Mohon jelaskan permintaan Anda."
+      },
+      "expected": {
+        "http_status": 200,
+        "intent": "unknown",
+        "status": "clarification_needed",
+        "contains": "jelaskan"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.003
+    },
+    {
+      "query": "Cek status tiket saya",
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "ticket_status",
+        "data": "Sebutkan tepat satu ID tiket dengan format TICKET-XXXX, misalnya TICKET-0002."
+      },
+      "expected": {
+        "http_status": 200,
+        "intent": "ticket_status",
+        "status": "clarification_needed",
+        "contains": "tepat satu"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.02
+    },
+    {
+      "query": "Cek TICKET-0001 dan TICKET-0002",
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "ticket_status",
+        "data": "Sebutkan tepat satu ID tiket dengan format TICKET-XXXX, misalnya TICKET-0002."
+      },
+      "expected": {
+        "http_status": 200,
+        "intent": "ticket_status",
+        "status": "clarification_needed",
+        "contains": "tepat satu"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.003
+    },
+    {
+      "query": "Bagaimana cara mendapatkan akses ke sistem internal baru?",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Pengajuan akses ke sistem internal baru dilakukan melalui tiket IT dengan persetujuan atasan, dan biasanya diproses dalam 1-2 hari kerja. [FAQ 10]"
+      },
+      "expected": {
+        "http_status": 200,
+        "intent": "faq",
+        "status": "success",
+        "contains": "FAQ 10"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.008
+    },
+    {
+      "query": "   ",
+      "http_status": 422,
+      "response": {
+        "status": "error",
+        "intent": "unknown",
+        "data": "Input harus berisi query berupa teks 1-2000 karakter, tidak kosong."
+      },
+      "expected": {
+        "http_status": 422,
+        "intent": "unknown",
+        "status": "error",
+        "contains": "Input"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.003
+    }
+  ]
+}

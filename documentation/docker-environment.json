@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-11-28T16:31:30.8021730Z",
+  "server_version": "29.9.3",
+  "platform": "Docker Desktop 4.100.1 (247138)",
+  "os": "linux",
+  "architecture": "amd64",
+  "image_id": "sha256:7ee46248dfecd942588915491655d5935ef4033b2ee154444abf862cc3782e16",
+  "container_user": "10001",
+  "api_key_in_image_metadata": false,
+  "api_key_passed_at_runtime": true,
+  "docker_live_fresh_gemini_responses": 3,
+  "external_http_passed": 9,
+  "external_http_total": 9
+}

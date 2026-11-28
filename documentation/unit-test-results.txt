@@ -1,0 +1,20 @@
+D:\REWORK\Individual Assignment 4\it-helpdesk-assignment\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_faq_leave_replay (test_app.HelpdeskTests.test_faq_leave_replay) ... ok
+test_faq_mentions_ticket_still_uses_rag (test_app.HelpdeskTests.test_faq_mentions_ticket_still_uses_rag) ... ok
+test_faq_vpn_replay (test_app.HelpdeskTests.test_faq_vpn_replay) ... ok
+test_llm_cannot_cite_unretrieved_faq (test_app.HelpdeskTests.test_llm_cannot_cite_unretrieved_faq) ... ok
+test_llm_failure_is_structured (test_app.HelpdeskTests.test_llm_failure_is_structured) ... ok
+test_missing_and_multiple_ticket_ids (test_app.HelpdeskTests.test_missing_and_multiple_ticket_ids) ... ok
+test_reject_partial_id_match (test_app.HelpdeskTests.test_reject_partial_id_match) ... ok
+test_replay_never_calls_provider_for_unseen_query (test_app.HelpdeskTests.test_replay_never_calls_provider_for_unseen_query) ... ok
+test_retrieval_and_index_integrity (test_app.HelpdeskTests.test_retrieval_and_index_integrity) ... ok
+test_ticket_exact_and_case_insensitive (test_app.HelpdeskTests.test_ticket_exact_and_case_insensitive) ... ok
+test_ticket_not_found_is_not_crash (test_app.HelpdeskTests.test_ticket_not_found_is_not_crash) ... ok
+test_unsupported_query (test_app.HelpdeskTests.test_unsupported_query) ... ok
+test_validation (test_app.HelpdeskTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.145s
+
+OK

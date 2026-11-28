@@ -1,0 +1,14 @@
+INFO:     172.17.0.1:41552 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     172.17.0.1:41562 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41572 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41582 - "POST /ask HTTP/1.1" 200 OK
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.17.0.1:41590 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41598 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41600 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41610 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41616 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:38722 - "POST /ask HTTP/1.1" 422 Unprocessable Content

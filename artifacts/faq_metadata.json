@@ -1,0 +1,219 @@
+[
+  {
+    "faq_id": 1,
+    "category": "Cuti & Absensi",
+    "question": "Berapa jatah cuti tahunan karyawan tetap?",
+    "answer": "Karyawan tetap mendapat jatah 12 hari cuti tahunan yang dapat diambil setelah masa kerja minimal 3 bulan.",
+    "content": "Q: Berapa jatah cuti tahunan karyawan tetap?\nA: Karyawan tetap mendapat jatah 12 hari cuti tahunan yang dapat diambil setelah masa kerja minimal 3 bulan."
+  },
+  {
+    "faq_id": 2,
+    "category": "Cuti & Absensi",
+    "question": "Bagaimana cara mengajukan cuti?",
+    "answer": "Cuti diajukan melalui portal HR internal minimal 3 hari kerja sebelum tanggal cuti, dan memerlukan persetujuan atasan langsung.",
+    "content": "Q: Bagaimana cara mengajukan cuti?\nA: Cuti diajukan melalui portal HR internal minimal 3 hari kerja sebelum tanggal cuti, dan memerlukan persetujuan atasan langsung."
+  },
+  {
+    "faq_id": 3,
+    "category": "Cuti & Absensi",
+    "question": "Apakah cuti yang tidak terpakai bisa dibawa ke tahun berikutnya?",
+    "answer": "Sisa cuti dapat dibawa maksimal 6 hari ke tahun berikutnya, dan harus digunakan dalam kuartal pertama tahun tersebut.",
+    "content": "Q: Apakah cuti yang tidak terpakai bisa dibawa ke tahun berikutnya?\nA: Sisa cuti dapat dibawa maksimal 6 hari ke tahun berikutnya, dan harus digunakan dalam kuartal pertama tahun tersebut."
+  },
+  {
+    "faq_id": 4,
+    "category": "Cuti & Absensi",
+    "question": "Bagaimana prosedur izin sakit?",
+    "answer": "Izin sakit lebih dari 1 hari wajib menyertakan surat keterangan dokter yang diunggah ke portal HR maksimal 2 hari setelah kembali bekerja.",
+    "content": "Q: Bagaimana prosedur izin sakit?\nA: Izin sakit lebih dari 1 hari wajib menyertakan surat keterangan dokter yang diunggah ke portal HR maksimal 2 hari setelah kembali bekerja."
+  },
+  {
+    "faq_id": 5,
+    "category": "Cuti & Absensi",
+    "question": "Apakah bisa mengambil cuti mendadak untuk keperluan darurat?",
+    "answer": "Cuti darurat dapat diajukan langsung ke atasan melalui chat/telepon, dengan pengajuan formal di sistem HR maksimal 1 hari kerja setelahnya.",
+    "content": "Q: Apakah bisa mengambil cuti mendadak untuk keperluan darurat?\nA: Cuti darurat dapat diajukan langsung ke atasan melalui chat/telepon, dengan pengajuan formal di sistem HR maksimal 1 hari kerja setelahnya."
+  },
+  {
+    "faq_id": 6,
+    "category": "Cuti & Absensi",
+    "question": "Bagaimana cara melihat sisa cuti yang saya miliki?",
+    "answer": "Sisa cuti dapat dilihat secara real-time melalui portal HR pada menu 'Ringkasan Cuti Saya'.",
+    "content": "Q: Bagaimana cara melihat sisa cuti yang saya miliki?\nA: Sisa cuti dapat dilihat secara real-time melalui portal HR pada menu 'Ringkasan Cuti Saya'."
+  },
+  {
+    "faq_id": 7,
+    "category": "Cuti & Absensi",
+    "question": "Apakah cuti bersama/libur nasional mengurangi jatah cuti tahunan?",
+    "answer": "Cuti bersama dan libur nasional tidak mengurangi jatah cuti tahunan karyawan.",
+    "content": "Q: Apakah cuti bersama/libur nasional mengurangi jatah cuti tahunan?\nA: Cuti bersama dan libur nasional tidak mengurangi jatah cuti tahunan karyawan."
+  },
+  {
+    "faq_id": 8,
+    "category": "Akses & Password",
+    "question": "Bagaimana cara reset password VPN perusahaan?",
+    "answer": "Reset password VPN dapat dilakukan mandiri melalui portal self-service IT, atau menghubungi tim IT Support jika akun terkunci.",
+    "content": "Q: Bagaimana cara reset password VPN perusahaan?\nA: Reset password VPN dapat dilakukan mandiri melalui portal self-service IT, atau menghubungi tim IT Support jika akun terkunci."
+  },
+  {
+    "faq_id": 9,
+    "category": "Akses & Password",
+    "question": "Kenapa saya tidak bisa login ke email perusahaan?",
+    "answer": "Kegagalan login biasanya disebabkan password kedaluwarsa (wajib diganti setiap 90 hari) atau akun terkunci karena percobaan login yang gagal berulang kali.",
+    "content": "Q: Kenapa saya tidak bisa login ke email perusahaan?\nA: Kegagalan login biasanya disebabkan password kedaluwarsa (wajib diganti setiap 90 hari) atau akun terkunci karena percobaan login yang gagal berulang kali."
+  },
+  {
+    "faq_id": 10,
+    "category": "Akses & Password",
+    "question": "Bagaimana cara mendapatkan akses ke sistem internal baru?",
+    "answer": "Pengajuan akses sistem baru dilakukan melalui tiket IT dengan persetujuan atasan, dan biasanya diproses dalam 1-2 hari kerja.",
+    "content": "Q: Bagaimana cara mendapatkan akses ke sistem internal baru?\nA: Pengajuan akses sistem baru dilakukan melalui tiket IT dengan persetujuan atasan, dan biasanya diproses dalam 1-2 hari kerja."
+  },
+  {
+    "faq_id": 11,
+    "category": "Akses & Password",
+    "question": "Apakah password wajib diganti secara berkala?",
+    "answer": "Ya, seluruh password akun perusahaan wajib diganti setiap 90 hari sesuai kebijakan keamanan data internal.",
+    "content": "Q: Apakah password wajib diganti secara berkala?\nA: Ya, seluruh password akun perusahaan wajib diganti setiap 90 hari sesuai kebijakan keamanan data internal."
+  },
+  {
+    "faq_id": 12,
+    "category": "Akses & Password",
+    "question": "Bagaimana jika lupa password akun laptop kerja?",
+    "answer": "Hubungi tim IT Support melalui tiket untuk reset password akun laptop, verifikasi identitas akan dilakukan sebelum reset dilakukan.",
+    "content": "Q: Bagaimana jika lupa password akun laptop kerja?\nA: Hubungi tim IT Support melalui tiket untuk reset password akun laptop, verifikasi identitas akan dilakukan sebelum reset dilakukan."
+  },
+  {
+    "faq_id": 13,
+    "category": "Akses & Password",
+    "question": "Apakah bisa mengakses sistem internal dari luar kantor?",
+    "answer": "Akses dari luar kantor memerlukan koneksi VPN aktif yang sudah terinstal pada perangkat kerja resmi.",
+    "content": "Q: Apakah bisa mengakses sistem internal dari luar kantor?\nA: Akses dari luar kantor memerlukan koneksi VPN aktif yang sudah terinstal pada perangkat kerja resmi."
+  },
+  {
+    "faq_id": 14,
+    "category": "Perangkat & Equipment",
+    "question": "Bagaimana cara mengajukan permintaan laptop baru?",
+    "answer": "Permintaan laptop baru diajukan melalui tiket IT dengan justifikasi kebutuhan, dan memerlukan persetujuan manajer serta tim IT Asset.",
+    "content": "Q: Bagaimana cara mengajukan permintaan laptop baru?\nA: Permintaan laptop baru diajukan melalui tiket IT dengan justifikasi kebutuhan, dan memerlukan persetujuan manajer serta tim IT Asset."
+  },
+  {
+    "faq_id": 15,
+    "category": "Perangkat & Equipment",
+    "question": "Apa yang harus dilakukan jika laptop kerja rusak?",
+    "answer": "Laporkan kerusakan melalui tiket IT dengan kategori 'Hardware Issue', sertakan deskripsi masalah agar tim dapat memberikan unit pengganti sementara jika diperlukan.",
+    "content": "Q: Apa yang harus dilakukan jika laptop kerja rusak?\nA: Laporkan kerusakan melalui tiket IT dengan kategori 'Hardware Issue', sertakan deskripsi masalah agar tim dapat memberikan unit pengganti sementara jika diperlukan."
+  },
+  {
+    "faq_id": 16,
+    "category": "Perangkat & Equipment",
+    "question": "Berapa lama waktu perbaikan perangkat yang rusak?",
+    "answer": "Perbaikan ringan umumnya selesai dalam 1-3 hari kerja, sedangkan kerusakan berat dapat memerlukan waktu lebih lama tergantung ketersediaan sparepart.",
+    "content": "Q: Berapa lama waktu perbaikan perangkat yang rusak?\nA: Perbaikan ringan umumnya selesai dalam 1-3 hari kerja, sedangkan kerusakan berat dapat memerlukan waktu lebih lama tergantung ketersediaan sparepart."
+  },
+  {
+    "faq_id": 17,
+    "category": "Perangkat & Equipment",
+    "question": "Apakah karyawan bisa menginstal software pribadi di laptop kerja?",
+    "answer": "Instalasi software di luar daftar yang disetujui perusahaan memerlukan izin tertulis dari tim IT Security terlebih dahulu.",
+    "content": "Q: Apakah karyawan bisa menginstal software pribadi di laptop kerja?\nA: Instalasi software di luar daftar yang disetujui perusahaan memerlukan izin tertulis dari tim IT Security terlebih dahulu."
+  },
+  {
+    "faq_id": 18,
+    "category": "Perangkat & Equipment",
+    "question": "Bagaimana prosedur pengembalian perangkat saat resign?",
+    "answer": "Seluruh perangkat kerja (laptop, aksesoris) wajib dikembalikan ke tim IT Asset pada hari kerja terakhir, dengan form serah terima yang ditandatangani.",
+    "content": "Q: Bagaimana prosedur pengembalian perangkat saat resign?\nA: Seluruh perangkat kerja (laptop, aksesoris) wajib dikembalikan ke tim IT Asset pada hari kerja terakhir, dengan form serah terima yang ditandatangani."
+  },
+  {
+    "faq_id": 19,
+    "category": "Onboarding & HR",
+    "question": "Apa saja yang perlu disiapkan karyawan baru di hari pertama?",
+    "answer": "Karyawan baru perlu membawa dokumen identitas asli untuk verifikasi, dan akan menerima akun email serta akses sistem pada hari pertama.",
+    "content": "Q: Apa saja yang perlu disiapkan karyawan baru di hari pertama?\nA: Karyawan baru perlu membawa dokumen identitas asli untuk verifikasi, dan akan menerima akun email serta akses sistem pada hari pertama."
+  },
+  {
+    "faq_id": 20,
+    "category": "Onboarding & HR",
+    "question": "Bagaimana cara mengakses slip gaji bulanan?",
+    "answer": "Slip gaji dapat diunduh setiap tanggal 25 melalui portal HR pada menu 'Payroll'.",
+    "content": "Q: Bagaimana cara mengakses slip gaji bulanan?\nA: Slip gaji dapat diunduh setiap tanggal 25 melalui portal HR pada menu 'Payroll'."
+  },
+  {
+    "faq_id": 21,
+    "category": "Onboarding & HR",
+    "question": "Bagaimana cara mengubah data rekening bank untuk penggajian?",
+    "answer": "Perubahan rekening bank dapat dilakukan melalui portal HR pada menu 'Data Pribadi', dan memerlukan verifikasi dokumen pendukung.",
+    "content": "Q: Bagaimana cara mengubah data rekening bank untuk penggajian?\nA: Perubahan rekening bank dapat dilakukan melalui portal HR pada menu 'Data Pribadi', dan memerlukan verifikasi dokumen pendukung."
+  },
+  {
+    "faq_id": 22,
+    "category": "Onboarding & HR",
+    "question": "Apakah perusahaan menyediakan asuransi kesehatan?",
+    "answer": "Seluruh karyawan tetap mendapat fasilitas asuransi kesehatan yang aktif sejak bulan pertama bekerja, mencakup rawat inap dan rawat jalan.",
+    "content": "Q: Apakah perusahaan menyediakan asuransi kesehatan?\nA: Seluruh karyawan tetap mendapat fasilitas asuransi kesehatan yang aktif sejak bulan pertama bekerja, mencakup rawat inap dan rawat jalan."
+  },
+  {
+    "faq_id": 23,
+    "category": "Onboarding & HR",
+    "question": "Bagaimana cara mengajukan reimbursement biaya kerja?",
+    "answer": "Reimbursement diajukan melalui portal HR dengan mengunggah bukti pembayaran, dan diproses dalam siklus payroll berikutnya.",
+    "content": "Q: Bagaimana cara mengajukan reimbursement biaya kerja?\nA: Reimbursement diajukan melalui portal HR dengan mengunggah bukti pembayaran, dan diproses dalam siklus payroll berikutnya."
+  },
+  {
+    "faq_id": 24,
+    "category": "Onboarding & HR",
+    "question": "Kepada siapa saya melapor jika ada masalah dengan atasan langsung?",
+    "answer": "Masalah dengan atasan dapat dilaporkan ke HR Business Partner masing-masing departemen atau melalui kanal pengaduan rahasia perusahaan.",
+    "content": "Q: Kepada siapa saya melapor jika ada masalah dengan atasan langsung?\nA: Masalah dengan atasan dapat dilaporkan ke HR Business Partner masing-masing departemen atau melalui kanal pengaduan rahasia perusahaan."
+  },
+  {
+    "faq_id": 25,
+    "category": "Kebijakan Kerja",
+    "question": "Apakah perusahaan menerapkan kebijakan kerja hybrid?",
+    "answer": "Ya, karyawan dapat bekerja dari rumah maksimal 2 hari per minggu sesuai kesepakatan dengan atasan masing-masing tim.",
+    "content": "Q: Apakah perusahaan menerapkan kebijakan kerja hybrid?\nA: Ya, karyawan dapat bekerja dari rumah maksimal 2 hari per minggu sesuai kesepakatan dengan atasan masing-masing tim."
+  },
+  {
+    "faq_id": 26,
+    "category": "Kebijakan Kerja",
+    "question": "Berapa jam kerja standar per hari?",
+    "answer": "Jam kerja standar adalah 8 jam per hari, Senin-Jumat, dengan fleksibilitas jam masuk antara pukul 08.00-10.00.",
+    "content": "Q: Berapa jam kerja standar per hari?\nA: Jam kerja standar adalah 8 jam per hari, Senin-Jumat, dengan fleksibilitas jam masuk antara pukul 08.00-10.00."
+  },
+  {
+    "faq_id": 27,
+    "category": "Kebijakan Kerja",
+    "question": "Apakah ada kebijakan lembur dan kompensasinya?",
+    "answer": "Lembur yang disetujui atasan akan dikompensasi sesuai regulasi ketenagakerjaan yang berlaku, dihitung berdasarkan jam kerja tambahan yang tercatat.",
+    "content": "Q: Apakah ada kebijakan lembur dan kompensasinya?\nA: Lembur yang disetujui atasan akan dikompensasi sesuai regulasi ketenagakerjaan yang berlaku, dihitung berdasarkan jam kerja tambahan yang tercatat."
+  },
+  {
+    "faq_id": 28,
+    "category": "Kebijakan Kerja",
+    "question": "Bagaimana kebijakan penggunaan cuti melahirkan/paternity leave?",
+    "answer": "Cuti melahirkan diberikan 3 bulan sesuai regulasi, sedangkan cuti paternity diberikan 2 hari kerja bagi karyawan pria.",
+    "content": "Q: Bagaimana kebijakan penggunaan cuti melahirkan/paternity leave?\nA: Cuti melahirkan diberikan 3 bulan sesuai regulasi, sedangkan cuti paternity diberikan 2 hari kerja bagi karyawan pria."
+  },
+  {
+    "faq_id": 29,
+    "category": "Tools & Kolaborasi",
+    "question": "Aplikasi apa yang digunakan untuk komunikasi internal tim?",
+    "answer": "Perusahaan menggunakan Slack sebagai kanal komunikasi utama, dan Google Meet untuk pertemuan virtual.",
+    "content": "Q: Aplikasi apa yang digunakan untuk komunikasi internal tim?\nA: Perusahaan menggunakan Slack sebagai kanal komunikasi utama, dan Google Meet untuk pertemuan virtual."
+  },
+  {
+    "faq_id": 30,
+    "category": "Tools & Kolaborasi",
+    "question": "Bagaimana cara mendapatkan akses ke Google Workspace perusahaan?",
+    "answer": "Akses Google Workspace otomatis diberikan bersamaan dengan pembuatan akun email perusahaan saat onboarding.",
+    "content": "Q: Bagaimana cara mendapatkan akses ke Google Workspace perusahaan?\nA: Akses Google Workspace otomatis diberikan bersamaan dengan pembuatan akun email perusahaan saat onboarding."
+  },
+  {
+    "faq_id": 31,
+    "category": "Tools & Kolaborasi",
+    "question": "Apakah ada pelatihan penggunaan tools internal untuk karyawan baru?",
+    "answer": "Sesi onboarding IT mencakup pelatihan dasar penggunaan tools internal, dijadwalkan pada minggu pertama karyawan bergabung.",
+    "content": "Q: Apakah ada pelatihan penggunaan tools internal untuk karyawan baru?\nA: Sesi onboarding IT mencakup pelatihan dasar penggunaan tools internal, dijadwalkan pada minggu pertama karyawan bergabung."
+  }
+]

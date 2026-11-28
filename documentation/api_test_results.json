@@ -1,0 +1,311 @@
+{
+  "created_at_utc": "2026-11-28T03:36:17.425587+00:00",
+  "transport": "FastAPI TestClient (ASGI), bukan container Docker",
+  "mode": "live",
+  "llm_model": "gemini-3.5-flash-lite",
+  "embedding_model": "gemini-embedding-2",
+  "data_profile": {
+    "entries": 31,
+    "columns": [
+      "faq_id",
+      "category",
+      "question",
+      "answer"
+    ],
+    "categories": {
+      "Cuti & Absensi": 7,
+      "Akses & Password": 6,
+      "Onboarding & HR": 6,
+      "Perangkat & Equipment": 5,
+      "Kebijakan Kerja": 4,
+      "Tools & Kolaborasi": 3
+    },
+    "missing_cells": 0,
+    "full_duplicates": 0,
+    "raw_sha256": "47f82c6cea6ba99e035c71bae6b05d4248ab4894fa4dc95809f3e9127563c2a6"
+  },
+  "total": 10,
+  "passed": 10,
+  "cases": [
+    {
+      "id": "S01",
+      "query": "Berapa jatah cuti tahunan karyawan tetap?",
+      "expected": {
+        "http_status": 200,
+        "intent": "faq",
+        "status": "success",
+        "top1_faq_id": 1,
+        "contains": "12"
+      },
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Karyawan tetap mendapat jatah 12 hari cuti tahunan yang dapat diambil setelah masa kerja minimal 3 bulan. [FAQ 1]"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "faq_id": 1,
+          "category": "Cuti & Absensi",
+          "question": "Berapa jatah cuti tahunan karyawan tetap?",
+          "answer": "Karyawan tetap mendapat jatah 12 hari cuti tahunan yang dapat diambil setelah masa kerja minimal 3 bulan.",
+          "cosine_similarity": 0.8669285774230957
+        },
+        {
+          "rank": 2,
+          "faq_id": 7,
+          "category": "Cuti & Absensi",
+          "question": "Apakah cuti bersama/libur nasional mengurangi jatah cuti tahunan?",
+          "answer": "Cuti bersama dan libur nasional tidak mengurangi jatah cuti tahunan karyawan.",
+          "cosine_similarity": 0.7488538026809692
+        },
+        {
+          "rank": 3,
+          "faq_id": 3,
+          "category": "Cuti & Absensi",
+          "question": "Apakah cuti yang tidak terpakai bisa dibawa ke tahun berikutnya?",
+          "answer": "Sisa cuti dapat dibawa maksimal 6 hari ke tahun berikutnya, dan harus digunakan dalam kuartal pertama tahun tersebut.",
+          "cosine_similarity": 0.7348564863204956
+        }
+      ],
+      "elapsed_seconds": 3.361,
+      "passed": true,
+      "execution": "real_endpoint_real_gemini"
+    },
+    {
+      "id": "S02",
+      "query": "Bagaimana cara reset password VPN perusahaan?",
+      "expected": {
+        "http_status": 200,
+        "intent": "faq",
+        "status": "success",
+        "top1_faq_id": 8,
+        "contains": "self-service"
+      },
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Reset password VPN dapat dilakukan secara mandiri melalui portal self-service IT, atau Anda dapat menghubungi tim IT Support jika akun Anda terkunci. [FAQ 8]"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "faq_id": 8,
+          "category": "Akses & Password",
+          "question": "Bagaimana cara reset password VPN perusahaan?",
+          "answer": "Reset password VPN dapat dilakukan mandiri melalui portal self-service IT, atau menghubungi tim IT Support jika akun terkunci.",
+          "cosine_similarity": 0.8618634939193726
+        },
+        {
+          "rank": 2,
+          "faq_id": 12,
+          "category": "Akses & Password",
+          "question": "Bagaimana jika lupa password akun laptop kerja?",
+          "answer": "Hubungi tim IT Support melalui tiket untuk reset password akun laptop, verifikasi identitas akan dilakukan sebelum reset dilakukan.",
+          "cosine_similarity": 0.745477020740509
+        },
+        {
+          "rank": 3,
+          "faq_id": 9,
+          "category": "Akses & Password",
+          "question": "Kenapa saya tidak bisa login ke email perusahaan?",
+          "answer": "Kegagalan login biasanya disebabkan password kedaluwarsa (wajib diganti setiap 90 hari) atau akun terkunci karena percobaan login yang gagal berulang kali.",
+          "cosine_similarity": 0.694438099861145
+        }
+      ],
+      "elapsed_seconds": 3.081,
+      "passed": true,
+      "execution": "real_endpoint_real_gemini"
+    },
+    {
+      "id": "S03",
+      "query": "Cek status TICKET-0002",
+      "expected": {
+        "http_status": 200,
+        "intent": "ticket_status",
+        "status": "success",
+        "top1_faq_id": null,
+        "contains": "Diproses"
+      },
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "ticket_status",
+        "data": "TICKET-0002: Permintaan akses Google Analytics. Status: Diproses. Pembaruan terakhir: 2026-08-25."
+      },
+      "retrieved": [],
+      "elapsed_seconds": 0.01,
+      "passed": true,
+      "execution": "real_endpoint_csv_or_validation"
+    },
+    {
+      "id": "S04",
+      "query": "Cek status TICKET-9999",
+      "expected": {
+        "http_status": 200,
+        "intent": "ticket_status",
+        "status": "not_found",
+        "top1_faq_id": null,
+        "contains": "tidak ditemukan"
+      },
+      "http_status": 200,
+      "response": {
+        "status": "not_found",
+        "intent": "ticket_status",
+        "data": "Tiket TICKET-9999 tidak ditemukan pada data mock. Periksa ID tiket Anda."
+      },
+      "retrieved": [],
+      "elapsed_seconds": 0.007,
+      "passed": true,
+      "execution": "real_endpoint_csv_or_validation"
+    },
+    {
+      "id": "S05",
+      "query": "Bagaimana cuaca besok?",
+      "expected": {
+        "http_status": 200,
+        "intent": "unknown",
+        "status": "clarification_needed",
+        "top1_faq_id": null,
+        "contains": "jelaskan"
+      },
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "unknown",
+        "data": "Saya membantu informasi kebijakan internal/IT atau pengecekan status tiket. Mohon jelaskan permintaan Anda."
+      },
+      "retrieved": [],
+      "elapsed_seconds": 0.004,
+      "passed": true,
+      "execution": "real_endpoint_csv_or_validation"
+    },
+    {
+      "id": "S06",
+      "query": "Cek status tiket saya",
+      "expected": {
+        "http_status": 200,
+        "intent": "ticket_status",
+        "status": "clarification_needed",
+        "top1_faq_id": null,
+        "contains": "tepat satu"
+      },
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "ticket_status",
+        "data": "Sebutkan tepat satu ID tiket dengan format TICKET-XXXX, misalnya TICKET-0002."
+      },
+      "retrieved": [],
+      "elapsed_seconds": 0.004,
+      "passed": true,
+      "execution": "real_endpoint_csv_or_validation"
+    },
+    {
+      "id": "S07",
+      "query": "Cek TICKET-0001 dan TICKET-0002",
+      "expected": {
+        "http_status": 200,
+        "intent": "ticket_status",
+        "status": "clarification_needed",
+        "top1_faq_id": null,
+        "contains": "tepat satu"
+      },
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "ticket_status",
+        "data": "Sebutkan tepat satu ID tiket dengan format TICKET-XXXX, misalnya TICKET-0002."
+      },
+      "retrieved": [],
+      "elapsed_seconds": 0.003,
+      "passed": true,
+      "execution": "real_endpoint_csv_or_validation"
+    },
+    {
+      "id": "S08",
+      "query": "Bagaimana cara mendapatkan akses ke sistem internal baru?",
+      "expected": {
+        "http_status": 200,
+        "intent": "faq",
+        "status": "success",
+        "top1_faq_id": 10,
+        "contains": "persetujuan"
+      },
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Pengajuan akses ke sistem internal baru dilakukan melalui tiket IT dengan persetujuan atasan, dan biasanya diproses dalam 1-2 hari kerja. [FAQ 10]"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "faq_id": 10,
+          "category": "Akses & Password",
+          "question": "Bagaimana cara mendapatkan akses ke sistem internal baru?",
+          "answer": "Pengajuan akses sistem baru dilakukan melalui tiket IT dengan persetujuan atasan, dan biasanya diproses dalam 1-2 hari kerja.",
+          "cosine_similarity": 0.8392448425292969
+        },
+        {
+          "rank": 2,
+          "faq_id": 13,
+          "category": "Akses & Password",
+          "question": "Apakah bisa mengakses sistem internal dari luar kantor?",
+          "answer": "Akses dari luar kantor memerlukan koneksi VPN aktif yang sudah terinstal pada perangkat kerja resmi.",
+          "cosine_similarity": 0.7170202732086182
+        },
+        {
+          "rank": 3,
+          "faq_id": 14,
+          "category": "Perangkat & Equipment",
+          "question": "Bagaimana cara mengajukan permintaan laptop baru?",
+          "answer": "Permintaan laptop baru diajukan melalui tiket IT dengan justifikasi kebutuhan, dan memerlukan persetujuan manajer serta tim IT Asset.",
+          "cosine_similarity": 0.6944957971572876
+        }
+      ],
+      "elapsed_seconds": 3.065,
+      "passed": true,
+      "execution": "real_endpoint_real_gemini"
+    },
+    {
+      "id": "S09",
+      "query": "   ",
+      "expected": {
+        "http_status": 422,
+        "intent": "unknown",
+        "status": "error",
+        "top1_faq_id": null,
+        "contains": "Input"
+      },
+      "http_status": 422,
+      "response": {
+        "status": "error",
+        "intent": "unknown",
+        "data": "Input harus berisi query berupa teks 1-2000 karakter, tidak kosong."
+      },
+      "retrieved": [],
+      "elapsed_seconds": 0.006,
+      "passed": true,
+      "execution": "real_endpoint_csv_or_validation"
+    },
+    {
+      "id": "S10",
+      "query": "Bagaimana cara reset password VPN perusahaan?",
+      "expected": {
+        "http_status": 503,
+        "status": "error"
+      },
+      "http_status": 503,
+      "response": {
+        "status": "error",
+        "intent": "unknown",
+        "data": "Layanan belum dapat memproses permintaan. Periksa konfigurasi, koneksi, atau kuota layanan; coba kembali."
+      },
+      "passed": true,
+      "execution": "fault_injection_not_real_provider_outage"
+    }
+  ]
+}

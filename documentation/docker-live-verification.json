@@ -1,0 +1,10 @@
+{
+  "verified_at_utc": "2026-11-28T16:31:30.8021730Z",
+  "image_id": "sha256:7ee46248dfecd942588915491655d5935ef4033b2ee154444abf862cc3782e16",
+  "build": "passed",
+  "mode": "live",
+  "port": 18004,
+  "external_http": "passed",
+  "run": "passed",
+  "container_id": "800d95c243c9992b1fab0d407fc00fda04edfe91b15d42b11b60ffafc1aa9c0e"
+}

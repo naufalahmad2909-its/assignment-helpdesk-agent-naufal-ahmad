@@ -1,0 +1,857 @@
+{
+  "identity": {
+    "raw_sha256": "47f82c6cea6ba99e035c71bae6b05d4248ab4894fa4dc95809f3e9127563c2a6",
+    "model": "gemini-embedding-2",
+    "dimension": 768,
+    "document_format": "title: {question} | text: {content}",
+    "faq_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "contents_sha256": "5884d6df4d4e92f09e972a9e48d601af40e79583d0b739771c5d3c1574df6f40"
+  },
+  "source": "real_gemini_embeddings_api",
+  "shape": [
+    31,
+    768
+  ],
+  "dtype": "float32",
+  "vectors_sha256": "3a7aa5589dc41611d8fb132c8bd382fe51c2bb8b01b206bf3a0adc20466e0698",
+  "api_records": [
+    {
+      "faq_id": 1,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "9fae169deb03ba10690d52773f3128a12776581bef3db94748d41a43d2ab3a6d",
+      "requested_at_utc": "2026-11-28T03:35:52.997634+00:00",
+      "latency_seconds": 0.73171530000036,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:50 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=576",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 2,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "645d4ba17d847b0c826470b11a11cddf1bb5ccb776e6f63fa8cf68cdc2187eac",
+      "requested_at_utc": "2026-11-28T03:35:53.556627+00:00",
+      "latency_seconds": 0.5588966999985132,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:50 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=521",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 3,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "76bf77bd4490ce3652fdd7686e9c4cedfcf292ae7fd4b89f1b1ff3666bc1d549",
+      "requested_at_utc": "2026-11-28T03:35:54.239389+00:00",
+      "latency_seconds": 0.6826706000010745,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:51 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=646",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 4,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "98d87a5814cb91ceb5821df792940b09583ac5beae5c1d188fde93bd99b98514",
+      "requested_at_utc": "2026-11-28T03:35:54.750663+00:00",
+      "latency_seconds": 0.5111978000004456,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:52 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=471",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 5,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "ba16ada6581a216e13c9ae84f861ad03d7858c53f52ca58a9491726712a3af14",
+      "requested_at_utc": "2026-11-28T03:35:55.185506+00:00",
+      "latency_seconds": 0.43460310000045865,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:52 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=398",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 6,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "6c542f0a14169debfc0aba9acc02dd83d6797153fcddfb5b28b9118038fe9d97",
+      "requested_at_utc": "2026-11-28T03:35:55.655514+00:00",
+      "latency_seconds": 0.46987260000059905,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:53 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=434",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 7,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "f54afad77a202c52179b729ab061b8331438176db5bd7c53d229b46e221190ef",
+      "requested_at_utc": "2026-11-28T03:35:56.127671+00:00",
+      "latency_seconds": 0.47207589999925403,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:53 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=438",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 8,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "a55856f577fc3344b4fe52077ee84832cafefc50608fe5bfe4d123774357d727",
+      "requested_at_utc": "2026-11-28T03:35:56.602138+00:00",
+      "latency_seconds": 0.47439680000024964,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:54 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=437",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 9,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "cc1dfa1b4c511daa362719369164d4d9cc132bbf66b3ac5de83e2b32c0829011",
+      "requested_at_utc": "2026-11-28T03:35:57.150955+00:00",
+      "latency_seconds": 0.5487109999994573,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:54 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=512",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 10,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "192c2ae062bd474f2a5dab30cb777f4c681304120eff1d4965c1293e6014cca7",
+      "requested_at_utc": "2026-11-28T03:35:57.624177+00:00",
+      "latency_seconds": 0.4731025999990379,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:55 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=437",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 11,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "6f5ba9dffba38fd0a4689e338dc293116212d43c52c0ad26b2348989705b360a",
+      "requested_at_utc": "2026-11-28T03:35:58.060483+00:00",
+      "latency_seconds": 0.4361805999997159,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:55 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=400",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 12,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "b23865b5e576ee5e40a47b8e2bd8fadd563d466666bce9526ee876273b9c39ba",
+      "requested_at_utc": "2026-11-28T03:35:58.562762+00:00",
+      "latency_seconds": 0.5021909999995842,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:55 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=466",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 13,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "0b3193dada01630bbcf68913c8ab9562a581fc6260262570b6109e3efc482f2b",
+      "requested_at_utc": "2026-11-28T03:35:59.041005+00:00",
+      "latency_seconds": 0.4781559999992169,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:56 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=443",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 14,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "0ce6ec3e2831ba35df6329d5783f8b97e1629e37b151b73cf6c92949301fff04",
+      "requested_at_utc": "2026-11-28T03:35:59.519802+00:00",
+      "latency_seconds": 0.4787152999997488,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:56 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=442",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 15,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "c6ab80c27bf30b9b3de8b20f1640721b7fa3d9a22858358ac606f3565c58ad70",
+      "requested_at_utc": "2026-11-28T03:35:59.961211+00:00",
+      "latency_seconds": 0.44110279999949853,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:57 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=406",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 16,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "8cc976f1c5877c393858b9b2ecdda57ed4b80080c86ce4125786e23232e04240",
+      "requested_at_utc": "2026-11-28T03:36:00.429588+00:00",
+      "latency_seconds": 0.46825619999981427,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:57 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=429",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 17,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "19d1719773cc29df771581930219c46cd1fc12cfc5737b63fdd5835c612bbe97",
+      "requested_at_utc": "2026-11-28T03:36:00.934549+00:00",
+      "latency_seconds": 0.5048903000006248,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:58 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=468",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 18,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "7686d16c65d7d21e7e24e46e8df232707f8b62c0c6f818ccf9539c37a3c64f67",
+      "requested_at_utc": "2026-11-28T03:36:01.488655+00:00",
+      "latency_seconds": 0.553929399999106,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:58 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=517",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 19,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "0a5dc612a5e7942cd90c45a9501f1133c4b9a3ec6a2f7841d7ebe2e35df7d6d3",
+      "requested_at_utc": "2026-11-28T03:36:02.069474+00:00",
+      "latency_seconds": 0.5807421000008617,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:59 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=544",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 20,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "1b4a3b8b8d71c909f0b2d2411a005e322469a500a2025c4c1070271da8953471",
+      "requested_at_utc": "2026-11-28T03:36:02.535610+00:00",
+      "latency_seconds": 0.46603260000119917,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:35:59 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=430",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 21,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "3fc8925508d7e6e8352f2397d62a545f2ddebe3d7cc9a9dcc66fc05e8ad7ca93",
+      "requested_at_utc": "2026-11-28T03:36:02.982119+00:00",
+      "latency_seconds": 0.4463596999994479,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:00 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=409",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 22,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "c84bac31fd7c2694fa3b4f96aabb3c3265f1f9f9f254553cbda04c5e8f6ddd5d",
+      "requested_at_utc": "2026-11-28T03:36:03.436529+00:00",
+      "latency_seconds": 0.4542994000003091,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:00 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=418",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 23,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "3f55f503d892008d8ec5743290c077db40e0373d2ed976294d6c590b56717e09",
+      "requested_at_utc": "2026-11-28T03:36:03.924578+00:00",
+      "latency_seconds": 0.48791980000169133,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:01 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=433",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 24,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "5a251b9b9cad3563f22181deef8c45ec8013b098449bd4893788cdf0512e8b76",
+      "requested_at_utc": "2026-11-28T03:36:04.396221+00:00",
+      "latency_seconds": 0.47155259999999544,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:01 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=436",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 25,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "ffda3a4a57628a013122ad202245b20746fcce1bf1fd0e2c84fa200cdf5b2144",
+      "requested_at_utc": "2026-11-28T03:36:04.844922+00:00",
+      "latency_seconds": 0.4486204999993788,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:02 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=412",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 26,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "57a44ef272b80628ea66e4c9f10876675700f9dd4d38e21a0eaa5d6800010c56",
+      "requested_at_utc": "2026-11-28T03:36:05.309777+00:00",
+      "latency_seconds": 0.46477559999948426,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:02 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=430",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 27,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "ec00c7d8297f1e6b4f931b34566cf95f8e633fa6b8a72053f41cc67f5802fbdb",
+      "requested_at_utc": "2026-11-28T03:36:05.785865+00:00",
+      "latency_seconds": 0.4760022000009485,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:03 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=439",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 28,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "00b9f4f9d74484cc87a431cafaad559271d2415135a7ec4c20f559fc4f4824bb",
+      "requested_at_utc": "2026-11-28T03:36:06.295494+00:00",
+      "latency_seconds": 0.5095402999995713,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:03 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=471",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 29,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "fa696fd80eea7fcaf08de5a304c2c64aaae3c8938e4c3b9fea5a7e34c619777d",
+      "requested_at_utc": "2026-11-28T03:36:06.721402+00:00",
+      "latency_seconds": 0.42582600000059756,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:04 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=390",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 30,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "a6cc48d8a4f6c837259943f340d947771ec57432a3e6f9d52236eed67b3db93a",
+      "requested_at_utc": "2026-11-28T03:36:07.264738+00:00",
+      "latency_seconds": 0.5432547000000341,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:04 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=508",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    },
+    {
+      "faq_id": 31,
+      "source": "real_gemini_embeddings_api",
+      "model": "gemini-embedding-2",
+      "text_sha256": "30aa3a906ce6a22cbfc0f05374799bccbda5adf8fe90c35ef8206f75988930ae",
+      "requested_at_utc": "2026-11-28T03:36:07.824755+00:00",
+      "latency_seconds": 0.55988459999935,
+      "attempts": 1,
+      "api_metadata": {
+        "sdk_http_response": {
+          "headers": {
+            "content-type": "application/json; charset=UTF-8",
+            "vary": "Origin, X-Origin, Referer",
+            "content-encoding": "gzip",
+            "date": "Sat, 28 Nov 2026 03:36:05 GMT",
+            "server": "scaffolding on HTTPServer2",
+            "x-xss-protection": "0",
+            "x-frame-options": "SAMEORIGIN",
+            "x-content-type-options": "nosniff",
+            "server-timing": "gfet4t7; dur=524",
+            "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "transfer-encoding": "chunked"
+          }
+        }
+      }
+    }
+  ]
+}
